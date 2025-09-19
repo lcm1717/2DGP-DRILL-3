@@ -24,7 +24,8 @@ def move_bottom():
 
 def move_left():
     print('Moving left')
-
+    for y in range(0,600,5):
+        draw_boy(50,y)
     pass
 
 def move_rectangle():
